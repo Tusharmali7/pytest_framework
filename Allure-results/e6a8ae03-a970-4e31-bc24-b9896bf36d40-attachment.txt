@@ -1,0 +1,1 @@
+INFO     root:test_admin_login.py:42 **************Test_valid_login_Started***************

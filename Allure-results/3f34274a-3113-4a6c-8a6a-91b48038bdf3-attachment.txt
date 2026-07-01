@@ -1,0 +1,2 @@
+INFO     root:test_admin_login.py:16 **************Test_01_Admin_Login***************
+INFO     root:test_admin_login.py:17 **************Title_verification***************
